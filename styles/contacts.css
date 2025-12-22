@@ -1,0 +1,77 @@
+img {
+    width: 100%;
+    height: 2vw;
+}
+h1 {
+    text-align: center;
+    font-family: 'BuyanBold';
+    font-size: 6vw;
+    margin-top: 3vw;
+}
+h2 {
+    font-family: 'BuyanBold';
+    margin-left: 12vw;
+    font-size: 6vw;
+    margin-top: 4vw;
+    margin-bottom: 2vw;
+}
+iframe {
+    width: 100%;
+    height: 60vw;
+}
+.adress {
+    position: relative;
+}
+.adress div {
+    display: flex;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    z-index: 10000;
+    background-color: white;
+    height: 10vw;
+    width: 55vw;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 0 0 5vw;
+    gap: 2vw;
+}
+.adress img {
+    width: 2.4vw;
+    height: 3vw;
+}
+.adress p {
+    color: black;
+    font-family: 'Nunito';
+    margin-left: 0px;
+}
+.a1 {
+    margin-left: 12vw;
+    font-size: 2.3vw;
+}
+.contacts {
+    margin-top: 10vw;
+}
+
+.contact {
+    display: flex;
+    margin-left: 12vw;
+    gap: 2vw;
+    justify-content: left;
+    align-items: center;
+    margin-bottom: 2vw;
+}
+.contact img {
+    width: 4vw;
+    height: 4vw;
+}
+#xcom {
+    border: 1px solid white;
+    border-radius: 10vw;
+}
+.contact p {
+    font-size: 2.6vw;
+}
+footer {
+    margin-top: 5vw;
+}

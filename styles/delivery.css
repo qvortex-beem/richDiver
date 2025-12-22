@@ -1,0 +1,110 @@
+.bgimg {
+    background-image: url(../pictures/picturebackgroundzakaz.png);
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    height: 22vw;
+    margin-bottom: 7vw;
+}
+
+h2 {
+    margin-left: 12vw;
+    margin-bottom: 2vw;
+    font-family: 'BuyanBold';
+    font-size: 6vw;
+}
+
+.result {
+    margin: 0px 12vw;
+    border: 1px solid white;
+    border-radius: 3.5vw;
+    display: flex;
+    justify-content: space-between;
+    padding: 2vw 6vw;
+
+}
+.result div {
+    height: 10vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 2.5vw;
+}
+.result div:last-child {
+    text-align: right;
+}
+.inCart {
+    margin: 4vw 12vw;
+    margin-bottom: 6vw;
+    text-align: right;
+}
+.inCart a {
+    display: inline-block;
+    width: 30vw;
+    height: 6vw;
+    border: 1px solid white;
+    border-radius: 5vw;
+    text-align: center;
+    line-height: 6vw;
+    text-decoration: none;
+    font-size: 4vw;
+    font-family: 'NunitoBold';
+}
+
+select {
+    margin-left: 12vw;
+    width: 75vw;
+    height: 8vw;
+    background-color: transparent;
+    appearance: none;
+    -webkit-appearance: none; 
+    -moz-appearance: none;
+    padding-left: 6vw;
+    font-size: 4vw;
+    font-family: 'NunitoBold';
+    border: 1px solid white;
+    border-radius: 5vw;
+    margin-bottom: 5vw;
+}
+select:open {
+    background-color: #000912;
+}
+option {
+    background-color: #000912;
+}
+.adress {
+    width: 75vw;
+    height: 8vw;
+    margin-left: 12vw;
+    background-color: transparent;
+    font-size: 4vw;
+    border: 1px solid white;
+    border-radius: 5vw;
+    padding-left: 6vw;
+    margin-bottom: 6vw;
+}
+.adress::placeholder {
+    color: currentColor;
+    opacity: 1;
+    font-family: 'NunitoBold';
+    font-style: italic;
+}
+.adress:focus {
+    outline: none;
+}
+.pay-btn {
+    width: 75vw;
+    height: 10vw;
+    margin: 0 12vw;
+    background-color: white;
+    color: #000912;
+    line-height: 10vw;
+    text-align: center;
+    font-family: 'NunitoBold';
+    font-size: 4vw;
+    border-radius: 5vw;
+    margin-bottom: 8vw;
+}
+h1 {
+    font-size: 8vw;
+    font-family: 'BuyanBold';
+}

@@ -1,0 +1,33 @@
+.skirtimg {
+    width: 100%;
+    height: 1.8vw;
+}
+h2 {
+    margin-top: 7vw;
+}
+#newBlyudo {
+    display: block;
+    border: 1px solid white;
+    border-radius: 2vw;
+    height: 20vw;
+    width: 20vw;
+    margin-left: 3vw;
+    line-height: 20vw;
+    text-align: center;
+    text-decoration: none;
+    font-size: 8vw;
+}
+
+.order-btn {
+    margin: 6vw 12vw;
+    width: 75vw;
+    height: 8vw;
+    border: 1px solid white;
+    border-radius: 5vw;
+    line-height: 8vw;
+    text-align: center;
+    font-family: 'NunitoBold';
+    font-size: 4.6vw;
+    display: block;
+    text-decoration: none;
+}

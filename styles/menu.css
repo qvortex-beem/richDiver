@@ -1,0 +1,145 @@
+.heading {
+    background-image: url(../pictures/pictureskirt.png);
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    height: 20vw;
+    padding-top: 3vw;
+    margin-bottom: 2vw;
+}
+.heading a {
+    display: inline-block;
+    background-color: #002A53;
+    width: 30vw;
+    height: 7vw;
+    text-align: center;
+    line-height: 7vw;
+    text-decoration: none;
+    font-family: 'NunitoBold';
+    border-radius: 40vw;
+    font-size: 2.4vw;
+}
+.heading a.first1 {
+    margin-top: 3vw;
+    width: 37vw;
+    position: relative;
+    left: -3vw;
+    padding-right: 2vw;
+    z-index: 2;
+}
+.heading a.second1 {
+    background-color: #002A5340;
+    position: relative;
+    left: -9vw;
+    padding-left: 2vw;
+}
+.heading a#first2 {
+    background-color: #002A5340;
+    z-index: 2;
+}
+.heading a#second2 {
+    background-color: #002A53;
+}
+.popularimg1 {
+    background-image: url(../pictures/picturebackgroundmenu1.png);
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    height: 82.3vw;
+    padding-top: 5vw;
+}
+.popularimg2 {
+    background-image: url(../pictures/picturebackgroundmenu2.png);
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    height: 50vw;
+    padding-top: 5vw;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'BuyanBold';
+    font-size: 6vw;
+}
+.popularimg1 h1,
+.popularimg2 h1 {
+    margin-bottom: 2vw;
+}
+/* сердечки и корзинки */
+.name p {
+    display: flex;
+    gap: 1vw;
+}
+.name p svg {
+    height: 2vw;
+    width: 2vw;
+    border: none;
+    border-radius: 0px;
+    cursor: pointer;
+    fill: transparent;
+    transform: translateY(0.5vw);
+}
+.name p label:last-of-type svg {
+    transform: translateY(0.4vw);
+}
+.like-checkbox {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.like-checkbox:checked + label .like-icon path {
+    fill: #FF0048;
+    stroke: #FF0048;
+}
+.cart-checkbox {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.cart-checkbox:checked + label .cart-icon path {
+    fill: #FF0048;
+    stroke: #FF0048;
+}
+
+.category {
+    display: inline-block;
+    background-color: #25384B40;
+    width: 37vw;
+    height: 7vw;
+    text-align: center;
+    line-height: 7vw;
+    font-family: 'NunitoBold';
+    border-radius: 40vw;
+    font-size: 2.4vw;
+    position: relative;
+    left: -3vw;
+    padding-right: 2vw;
+    margin: 5vw 0px;
+}
+.last-grid {
+    margin-bottom: 5vw;
+}
+
+/* шрифты */
+@font-face {
+  font-family: "Nunito";
+  src: url("fonts/Nunito/Nunito-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "NunitoBold";
+  src: url("fonts/Nunito/Nunito-Bold.ttf") format("truetype");
+  font-weight: normal;
+  font-style: bold;
+}
+@font-face {
+  font-family: "Buyan";
+  src: url("fonts/Buyan/BuyanRegular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "BuyanBold";
+  src: url("fonts/Buyan/BuyanBold.ttf") format("truetype");
+  font-weight: normal;
+  font-style: bold;
+}

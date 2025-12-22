@@ -1,0 +1,40 @@
+.bgimg {
+    background-image: url(../pictures/picturebackgroundnovostiyu.png);
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    height: 29.7vw;
+    margin-bottom: 5vw;
+}
+.new-margBottom {
+    margin-bottom: 4vw;
+}
+.txt {
+    font-size: 1.14vw;
+    color: black;
+    font-family: 'Nunito';
+}
+.reviews div:last-child {
+    display: flex;
+    justify-content: space-between;
+}
+.reviews div:last-child a {
+    color: black;
+    text-decoration: none;
+    font-family: 'Buyan';
+    font-size: 1.4vw;
+}
+#review1 {
+    background-image: url(../pictures/novosty/photo1.png);
+}
+#review2 {
+    background-image: url(../pictures/novosty/photo2.png);
+}
+#review3 {
+    background-image: url(../pictures/novosty/photo3.png);
+}
+#review4 {
+    background-image: url(../pictures/novosty/photo4.png);
+}
+footer {
+    margin-top: 6vw;
+}
